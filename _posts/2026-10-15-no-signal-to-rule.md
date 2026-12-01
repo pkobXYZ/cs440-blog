@@ -26,7 +26,7 @@ leaves the paper feeling a bit incomplete.
 
 ## Connections
 
-Like in _Raha: A General Tool to Analyze WAN Degradation_, this paper is attempting
+Like in [Raha: A General Tool to Analyze WAN Degradation]({{ site.baseurl }}{% post_url 2026-10-06-wan-degradation %}), this paper is attempting
 to algorithmically solve an optimization problem. Unfortunately, the paper did not
 find results that were as fruitful when it comes to improving networks. Hopefully,
 future work will change that.

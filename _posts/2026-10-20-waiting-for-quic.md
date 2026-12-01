@@ -28,8 +28,7 @@ information?
 
 ## Connections
 
-The paper seems to suffer from the same problem that _Understanding
-Partial Reachability in the Internet Core_ has to contend with, namely
+The paper seems to suffer from the same problem that [Understanding Partial Reachability in the Internet Core]({{ site.baseurl }}{% post_url 2026-10-01-partial-reachability %}) has to contend with, namely
 that the quality of its measurements depend on where the vantage points
 are located. This could make some of its finding a skewed picture.
 

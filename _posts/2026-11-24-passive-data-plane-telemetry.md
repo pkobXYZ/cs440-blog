@@ -25,9 +25,9 @@ to long distance attacks, but this is a real limitation regardless.
 
 ## Connections
 
-Like in _Waiting for QUIC_, the paper infers network behavior passively through
+Like in [Waiting for QUIC]({{ site.baseurl }}{% post_url 2026-10-20-waiting-for-quic %}), the paper infers network behavior passively through
 regular traffic. Both also look at malicious traffic, though for different reasons.
-Additionally, my critique harkens back to _Understanding Partial Reachability in the Internet Core_,
+Additionally, my critique harkens back to [Understanding Partial Reachability in the Internet Core]({{ site.baseurl }}{% post_url 2026-10-01-partial-reachability %}),
 since both papers deal with how the location of an observer affects visibility in
 measurement of network behavior. Both papers have to deal with gaps in what can be
 detected.

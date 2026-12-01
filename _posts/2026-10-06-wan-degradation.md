@@ -25,10 +25,10 @@ there are many variables defined. The paper can use more pseudo-code.
 ## Connections
 
 This paper is a great case study in how to work through design invariants, like those discussed
-in _There Is More to Internet Invariants Than Meets the Eye_. Rather than throwing the invariants
+in [There Is More to Internet Invariants Than Meets the Eye]({{ site.baseurl }}{% post_url 2026-09-24-internet-invariants %}). Rather than throwing the invariants
 away like previous algorithms, RAHA seeks to take them _all_ into account.
 
-Also, this paper is similar in structure to _Understanding Partial Reachability in the Internet Core_.
+Also, this paper is similar in structure to [Understanding Partial Reachability in the Internet Core]({{ site.baseurl }}{% post_url 2026-10-01-partial-reachability %}).
 Both present new algorithms which seek to improve on previous work. Both take a heuristic approach, since
 finding a perfect solution would be computationally infeasible.
 

@@ -26,7 +26,7 @@ These can be future extensions to the work done in this paper.
 
 ## Connections
 
-Like in _Raha: A General Tool to Analyze WAN Degradation_, the paper is solving
+Like in [Raha: A General Tool to Analyze WAN Degradation]({{ site.baseurl }}{% post_url 2026-10-06-wan-degradation %}), the paper is solving
 an optimization problem. It has to convert to a convex problem, just like in
 Raha with MetaOpt.
 

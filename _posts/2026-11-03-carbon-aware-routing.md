@@ -27,8 +27,8 @@ networking/computing today.
 
 ## Connections
 
-Once again, like in _Unlocking ECMP Programmability for Precise Traffic Control_
-or _Raha: A General Tool to Analyze WAN Degradation_, we come across a paper on
+Once again, like in [Unlocking ECMP Programmability for Precise Traffic Control]({{ site.baseurl }}{% post_url 2026-10-08-unlocking-ecmp-prog %})
+or [Raha: A General Tool to Analyze WAN Degradation]({{ site.baseurl }}{% post_url 2026-10-06-wan-degradation %}), we come across a paper on
 traffic engineering. However, unlike those previous papers, this one doesn't
 optimize for speed or reliability. Instead, the paper is solving for a different
 problem beyond efficiency, which makes it stand out in that regard.

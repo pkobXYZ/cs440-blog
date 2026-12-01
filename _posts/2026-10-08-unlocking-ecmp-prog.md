@@ -26,8 +26,7 @@ it seems like a bad idea to leave uncontrollable randomness in your network.
 
 ## Connections
 
-Like _Understanding Partial Reachability in the Internet Core_ and _Raha: A General Tool
-to Analyze WAN Degradation_, this paper covers inefficiencies in the way networks are
+Like [Understanding Partial Reachability in the Internet Core]({{ site.baseurl }}{% post_url 2026-10-01-partial-reachability %}) and [Raha: A General Tool to Analyze WAN Degradation]({{ site.baseurl }}{% post_url 2026-10-06-wan-degradation %}), this paper covers inefficiencies in the way networks are
 typically set up, which then lead to failure. However, unlike those previous papers,
 this paper discusses how to respond to network failure rather than just analyzing or
 anticipating it. As a result, this paper is much less algorithm heavy.

@@ -31,5 +31,5 @@ this problem.
 
 This paper is unlike any other we've read so far. Most papers focus on improving
 network efficiency, but this one focuses on an entirely different metric. In this
-sense, it's similar to _Exploring the Benefits of Carbon-Aware Routing_, which also
+sense, it's similar to [Exploring the Benefits of Carbon-Aware Routing]({{ site.baseurl }}{% post_url 2026-11-03-carbon-aware-routing %}), which also
 forgos efficiency in favor of another goal.

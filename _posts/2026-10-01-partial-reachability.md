@@ -30,13 +30,13 @@ to address these problems.
 ## Connections
 
 It is interesting how this paper effectively proves that the primary goal of the Internet's design,
-as described in _The Design Philosophy of the DARPA Internet Protocols_, has persisted; depsite the
+as described in [The Design Philosophy of the DARPA Internet Protocols](https://doi.org/10.1145/52324.52336), has persisted; depsite the
 many shifts that have happended over the years, such as the move to centralized services in place of
 peer-to-peer connections. Using the author's definition of the Internet core, there is no single
 entity in the world that can seize it.
 
 Additionally, it seems that partial reachability is a terminal condition of the internet. Like in
-_There Is More to Internet Invariants Than Meets the Eye_, human organizational constraints lead to
+[There Is More to Internet Invariants Than Meets the Eye]({{ site.baseurl }}{% post_url 2026-09-24-internet-invariants %}), human organizational constraints lead to
 patterns such as IP address cascade. Partial reachability is partially explained by disputes between
 organizations, so as long as we have disputes (forever) we will have partial reachability. Perhaps
 partial reachability should be treated as an invariant rather than a problem to be squashed?
